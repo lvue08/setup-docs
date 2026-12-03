@@ -247,6 +247,17 @@ Different types of network media have different features and benefits. Not all n
 A layer 2 switch does not need an IP address. The IP address assigned to the SVI is used to remotely access the switch. An IP address is not necessary for the switch to perform its operations.
 
 Note to not get any random servers <b>no ip domain-lookup<b>
+For router description
+<br>
+R1#configure terminal
+<br>
+R1(config)#interface g 0/0/0 or 0/0/1
+<br>
+R1(config-if)#ip address (Your given Ip address)
+<br>
+R1(config-if)#no shutdown
+<br>
+R1(config-if)#descrpition Connected to 0/0/0 or 0/0/1
 End of Ports and Addresses 2.6
 
 
